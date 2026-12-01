@@ -30,4 +30,4 @@ Tecnologías web y herramientas de desarrollo que se concretarán durante el an�
 
 ## Planificación
 
-[Tablero de Trello]()
+[Tablero de Trello](https://trello.com/invite/b/6b0ef62114f6a9ba438ba0f5/ATTI7cf1277fd84bde63271e2929c9ac8b7893408E14/repairfind)
